@@ -1,4 +1,4 @@
-VDN STUDIO — paquete para publicar
+VND STUDIO — paquete para publicar
 ==================================
 
 QUÉ HAY ACÁ
@@ -7,7 +7,7 @@ QUÉ HAY ACÁ
   fotos/            el primer cuadro del video, el retrato y el fondo de las
                     pantallas del medio
   capturas/         las ocho capturas de los sitios
-  marca/            favicons y la imagen que se ve al compartir el link
+  marca/            íconos y la imagen que se ve al compartir el link
   _headers          caché y seguridad (lo lee Cloudflare, no se toca)
   robots.txt        permite indexar todo
   sitemap.xml       una sola URL, la portada
@@ -15,21 +15,26 @@ QUÉ HAY ACÁ
 SUBIRLO A CLOUDFLARE PAGES
   1. cloudflare.com -> Workers & Pages -> Create -> Pages
   2. "Upload assets" y arrastrás ESTA carpeta entera (no el .zip)
-  3. Nombre del proyecto: vdn-studio
-  4. Deploy. Queda en vdn-studio.pages.dev
-  5. Custom domains -> agregás vdnstudio.com y Cloudflare te dice qué DNS poner
+  3. Nombre del proyecto: vnd-studio
+  4. Deploy. Queda en vnd-studio.pages.dev
+  5. Custom domains -> agregás estudiovnd.com y Cloudflare te dice qué DNS poner
 
-ANTES DE SALIR EN SERIO — TRES COSAS
-  1. El dominio. Todo el paquete dice https://vdnstudio.com. Si vas a usar otro,
-     hay que reemplazarlo en index.html (6 veces), robots.txt y sitemap.xml.
-  2. El correo. index.html tiene hola@vdnstudio.com en el botón "Por correo".
+ANTES DE SALIR EN SERIO — CUATRO COSAS
+  1. El dominio. Todo el paquete dice https://estudiovnd.com. Si el que compraste
+     tiene otra terminación (.com.ar, .studio, .ar), hay que reemplazarlo en
+     index.html (6 veces), robots.txt y sitemap.xml.
+  2. El correo. index.html tiene hola@estudiovnd.com en el botón "Por correo".
      Si esa casilla no existe todavía, hay que crearla o cambiar la dirección.
   3. Las reseñas. La pantalla "Clientes" tiene textos de ejemplo y lo dice en
      pantalla. Cuando estén las reales se reemplazan y se saca ese aviso.
+  4. La marca. El paquete VDN_Studio que tenías dibuja las letras V-D-N en ese
+     orden: monograma, favicons, firma de email y portada social. Nada de eso
+     sirve para VND. Los íconos de marca/ los armé en Archivo para que la página
+     no saliera sin ícono, pero el monograma hay que redibujarlo en serio.
 
 LO QUE YA ESTÁ BIEN
   WhatsApp: +54 9 11 2571 9820, en la barra y en el cierre.
   Los cuatro dominios sin registrar aparecen como "Dominio en trámite" y no son
   links. Cuando se registren, se convierten en links.
 
-Sitio creado por VDNconsulting by Cesar Notario · v1.0
+Sitio creado por VNDSTUDIO by Cesar Notario · v1.0

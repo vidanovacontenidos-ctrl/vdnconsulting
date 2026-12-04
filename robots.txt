@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://vdnstudio.com/sitemap.xml
+Sitemap: https://estudiovnd.com/sitemap.xml
