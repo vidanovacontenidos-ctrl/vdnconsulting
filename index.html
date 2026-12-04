@@ -439,7 +439,9 @@ img{display:block;max-width:100%}
   50%{transform:translateY(-50%) translateY(6px)}}
 
 .pie-sello{position:absolute;left:calc(28 * var(--u));bottom:calc(16 * var(--u));z-index:6;
-  font-size:9.5px;letter-spacing:.1em;color:rgba(236,234,228,.3)}
+  /* a .3 de opacidad y 9,5px el sello medía 2,34:1 sobre el fondo real:
+     ilegible. A .62 y 11px pasa el 4,5:1 y sigue siendo discreto */
+  font-size:11px;letter-spacing:.1em;color:rgba(236,234,228,.62)}
 
 /* ---------- la carga ----------
    El monograma se dibuja de un trazo, después se rellena, y la barra amarilla
@@ -736,28 +738,28 @@ img{display:block;max-width:100%}
     </div>
     <div class="resenas">
       <figure class="res">
-        <figcaption><span class="av">R</span><span class="quien">
-          <strong>Rossi Recalde</strong><em>DIROSSI · hace 3 semanas</em></span></figcaption>
-        <div class="estrellas" role="img" aria-label="5 de 5"></div>
-        <blockquote>Entendió el negocio mejor que yo en la primera charla. El catálogo quedó como lo tenía en la cabeza.</blockquote>
+        <figcaption><span class="av">—</span><span class="quien">
+          <strong>Nombre del cliente</strong><em>Empresa · fecha</em></span></figcaption>
+        <div class="estrellas" role="img" aria-label="Reseña de ejemplo"></div>
+        <blockquote>Acá va la reseña tal como la publicó el cliente en Google. Todavía no hay ninguna cargada.</blockquote>
       </figure>
       <figure class="res">
-        <figcaption><span class="av">F</span><span class="quien">
-          <strong>Fernando Aragón</strong><em>Fernando Aragón Ministries · hace 2 meses</em></span></figcaption>
-        <div class="estrellas" role="img" aria-label="5 de 5"></div>
-        <blockquote>Tenía la agenda, las prédicas y los libros en tres lados distintos. Ahora están en uno solo y lo manejo yo.</blockquote>
+        <figcaption><span class="av">—</span><span class="quien">
+          <strong>Nombre del cliente</strong><em>Empresa · fecha</em></span></figcaption>
+        <div class="estrellas" role="img" aria-label="Reseña de ejemplo"></div>
+        <blockquote>Acá va la reseña tal como la publicó el cliente en Google. Todavía no hay ninguna cargada.</blockquote>
       </figure>
       <figure class="res">
-        <figcaption><span class="av">D</span><span class="quien">
-          <strong>Diego Romano</strong><em>Barrilete Estudio · hace 1 mes</em></span></figcaption>
-        <div class="estrellas" role="img" aria-label="5 de 5"></div>
-        <blockquote>Le pasamos el proyecto a medio armar y volvió con una estructura que no se nos había ocurrido.</blockquote>
+        <figcaption><span class="av">—</span><span class="quien">
+          <strong>Nombre del cliente</strong><em>Empresa · fecha</em></span></figcaption>
+        <div class="estrellas" role="img" aria-label="Reseña de ejemplo"></div>
+        <blockquote>Acá va la reseña tal como la publicó el cliente en Google. Todavía no hay ninguna cargada.</blockquote>
       </figure>
       <figure class="res">
-        <figcaption><span class="av">G</span><span class="quien">
-          <strong>Gabriela Mujica</strong><em>Lumbrera de la Moda · hace 5 semanas</em></span></figcaption>
-        <div class="estrellas" role="img" aria-label="5 de 5"></div>
-        <blockquote>Le dije cómo quería que se sintiera la marca, no cómo quería que se viera. Volvió con las dos cosas.</blockquote>
+        <figcaption><span class="av">—</span><span class="quien">
+          <strong>Nombre del cliente</strong><em>Empresa · fecha</em></span></figcaption>
+        <div class="estrellas" role="img" aria-label="Reseña de ejemplo"></div>
+        <blockquote>Acá va la reseña tal como la publicó el cliente en Google. Todavía no hay ninguna cargada.</blockquote>
       </figure>
     </div>
   </section>
@@ -1039,6 +1041,18 @@ img{display:block;max-width:100%}
     if (Math.abs(dy) > 34 && !trabado) { ir(act + (dy > 0 ? 1 : -1)); y0 = null; }
   }, { passive: false });
   window.addEventListener('touchend', function () { y0 = null; sobreGal = false; }, { passive: true });
+
+  /* Con el teclado, el Tab recorre las seis pantallas aunque sólo se vea una:
+     el texto de las ocultas tiene que seguir en el documento para el buscador,
+     así que no se pueden apagar con visibility ni con inert. La salida es que
+     el foco mande: si cae en una pantalla que no está a la vista, la traemos.
+     Sin esto eran catorce pulsaciones sobre elementos transparentes. */
+  document.addEventListener('focusin', function (ev) {
+    var est = ev.target.closest && ev.target.closest('.est');
+    if (!est || est.classList.contains('on')) return;
+    var n = ests.indexOf(est);
+    if (n >= 0 && n !== act) ir(n);
+  });
 
   window.addEventListener('keydown', function (ev) {
     var k = ev.key;

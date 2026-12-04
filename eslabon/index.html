@@ -66,7 +66,7 @@
 /* VOICE: un producto terminado, sereno y preciso; lo recorre un gerente de IT, de compras o de operaciones de una empresa con obras.
    IDEA: la app es el eslabón: la pieza que une los sistemas de la empresa (ERP, inventario, monitoreo, fabricante, correo) con cada obra.
    PICTURE: el mapa de integraciones con datos que viajan por las líneas y, debajo, la app entera funcionando, como captura viva.
-   COLOUR and TYPE: todo en el negro cálido del sitio de Estudio VND (#0C0B0A), también la app; blanco hueso para el texto; naranja #F2711C para acciones, alertas y el llamado. Archivo, más ancha en títulos.
+   COLOUR and TYPE: todo en el negro cálido del sitio de VND Studio (#0C0B0A), también la app; blanco hueso para el texto; naranja #F2711C para acciones, alertas y el llamado. Archivo, más ancha en títulos.
    LAYOUT: título y mapa arriba; la ventana de la app a todo el ancho; después qué resuelve, el llamado y el sello. */
 :root{color-scheme:light dark;--site:#0C0B0A;--site-ink:#F3EFE8;--site-ink-2:#A39D94;--site-bd:rgba(243,239,232,.12);--naranja:#F2711C;
 --fondo:light-dark(#F4F6FA,#0E1424);--surf:light-dark(#FFFFFF,#151D30);--surf-2:light-dark(#F7F9FC,#1A2338);--ink:light-dark(#101828,#E8EDF6);--ink-2:light-dark(#5B6478,#A3AEC4);--bd:light-dark(#E6EAF1,#253049);--azul:light-dark(#1F4FD6,#6E95FF);
@@ -249,10 +249,9 @@ tr.hl td{animation:resalta 1.1s ease-out}
 .fuente i{width:7px;height:7px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 3px var(--ok-f)}
 .btn{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 15px;border-radius:10px;border:1px solid var(--bd);background:var(--surf);cursor:pointer;font-weight:600;font-size:14.5px;white-space:nowrap;box-shadow:var(--sombra);transition:background .15s,border-color .15s}
 .btn:hover{border-color:#4A443B}.btn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.btn.p{background:var(--azul);border-color:var(--azul);color:#16140F}.btn.p:hover{filter:brightness(1.08)}.btn.s{height:32px;padding:0 11px;font-size:13.5px;border-radius:8px}
 /* en pantalla táctil todo lo que se toca llega a 44px: el dedo no apunta como
    el mouse, y la mitad de los visitantes de esta página van a entrar del celular */
-}
-.btn.p{background:var(--azul);border-color:var(--azul);color:#16140F}.btn.p:hover{filter:brightness(1.08)}.btn.s{height:32px;padding:0 11px;font-size:13.5px;border-radius:8px}
 @media (pointer:coarse){
   .nv{min-height:44px}
   .btn{height:44px}
@@ -261,7 +260,7 @@ tr.hl td{animation:resalta 1.1s ease-out}
   .ico{width:44px;height:44px}
   .busca input{height:44px}
   .toast button{min-height:44px}
-
+}
 .btn:disabled{opacity:.45;cursor:not-allowed}
 .card{background:var(--surf);border-radius:14px;box-shadow:var(--sombra);border:1px solid var(--bd)}
 .kp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
@@ -403,7 +402,7 @@ tr.hl td{background:color-mix(in srgb,var(--naranja) 12%,transparent)}
       <div><svg aria-hidden="true"><use href="#i-roles"/></svg><h3>Perfiles y auditoría</h3><p>Cada perfil ve lo suyo: IT central, IT de obra, Compras, RRHH, Dirección. Cada cambio queda registrado con quién y cuándo.</p></div>
     </div>
     <div class="cta">
-      <p>Eslabón es un desarrollo a medida de Estudio VND y está en funcionamiento actualmente.<span>Lo adaptamos a tus procesos, tus perfiles y los sistemas que ya usás.</span></p>
+      <p>Eslabón es un desarrollo a medida de VND Studio y está en funcionamiento actualmente.<span>Lo adaptamos a tus procesos, tus perfiles y los sistemas que ya usás.</span></p>
       <a href="https://wa.me/5491125719820" target="_blank" rel="noopener">Solicitar demo</a>
     </div>
   </div>

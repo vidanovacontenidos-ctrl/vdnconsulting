@@ -440,7 +440,9 @@ img{display:block;max-width:100%}
   50%{transform:translateY(-50%) translateY(6px)}}
 
 .pie-sello{position:absolute;left:calc(28 * var(--u));bottom:calc(16 * var(--u));z-index:6;
-  font-size:9.5px;letter-spacing:.1em;color:rgba(236,234,228,.3)}
+  /* a .3 de opacidad y 9,5px el sello medía 2,34:1 sobre el fondo real:
+     ilegible. A .62 y 11px pasa el 4,5:1 y sigue siendo discreto */
+  font-size:11px;letter-spacing:.1em;color:rgba(236,234,228,.62)}
 
 /* ---------- la carga ----------
    El monograma se dibuja de un trazo, después se rellena, y la barra amarilla
@@ -737,28 +739,28 @@ img{display:block;max-width:100%}
     </div>
     <div class="resenas">
       <figure class="res">
-        <figcaption><span class="av">R</span><span class="quien">
-          <strong>Rossi Recalde</strong><em>DIROSSI · 3 weeks ago</em></span></figcaption>
-        <div class="estrellas" role="img" aria-label="5 out of 5"></div>
-        <blockquote>He understood the business better than I did in the first conversation. The catalogue came out exactly as I had pictured it.</blockquote>
+        <figcaption><span class="av">—</span><span class="quien">
+          <strong>Client name</strong><em>Company · date</em></span></figcaption>
+        <div class="estrellas" role="img" aria-label="Sample review"></div>
+        <blockquote>This is where the client’s Google review will go, word for word. None have been added yet.</blockquote>
       </figure>
       <figure class="res">
-        <figcaption><span class="av">F</span><span class="quien">
-          <strong>Fernando Aragón</strong><em>Fernando Aragón Ministries · 2 months ago</em></span></figcaption>
-        <div class="estrellas" role="img" aria-label="5 out of 5"></div>
-        <blockquote>My schedule, my sermons and my books lived in three different places. Now they are in one, and I run it myself.</blockquote>
+        <figcaption><span class="av">—</span><span class="quien">
+          <strong>Client name</strong><em>Company · date</em></span></figcaption>
+        <div class="estrellas" role="img" aria-label="Sample review"></div>
+        <blockquote>This is where the client’s Google review will go, word for word. None have been added yet.</blockquote>
       </figure>
       <figure class="res">
-        <figcaption><span class="av">D</span><span class="quien">
-          <strong>Diego Romano</strong><em>Barrilete Estudio · 1 month ago</em></span></figcaption>
-        <div class="estrellas" role="img" aria-label="5 out of 5"></div>
-        <blockquote>We handed over a half-built project and it came back with a structure we had not thought of.</blockquote>
+        <figcaption><span class="av">—</span><span class="quien">
+          <strong>Client name</strong><em>Company · date</em></span></figcaption>
+        <div class="estrellas" role="img" aria-label="Sample review"></div>
+        <blockquote>This is where the client’s Google review will go, word for word. None have been added yet.</blockquote>
       </figure>
       <figure class="res">
-        <figcaption><span class="av">G</span><span class="quien">
-          <strong>Gabriela Mujica</strong><em>Lumbrera de la Moda · 5 weeks ago</em></span></figcaption>
-        <div class="estrellas" role="img" aria-label="5 out of 5"></div>
-        <blockquote>I described how I wanted the brand to feel, not how I wanted it to look. It came back with both.</blockquote>
+        <figcaption><span class="av">—</span><span class="quien">
+          <strong>Client name</strong><em>Company · date</em></span></figcaption>
+        <div class="estrellas" role="img" aria-label="Sample review"></div>
+        <blockquote>This is where the client’s Google review will go, word for word. None have been added yet.</blockquote>
       </figure>
     </div>
   </section>
@@ -1040,6 +1042,18 @@ img{display:block;max-width:100%}
     if (Math.abs(dy) > 34 && !trabado) { ir(act + (dy > 0 ? 1 : -1)); y0 = null; }
   }, { passive: false });
   window.addEventListener('touchend', function () { y0 = null; sobreGal = false; }, { passive: true });
+
+  /* Con el teclado, el Tab recorre las seis pantallas aunque sólo se vea una:
+     el texto de las ocultas tiene que seguir en el documento para el buscador,
+     así que no se pueden apagar con visibility ni con inert. La salida es que
+     el foco mande: si cae en una pantalla que no está a la vista, la traemos.
+     Sin esto eran catorce pulsaciones sobre elementos transparentes. */
+  document.addEventListener('focusin', function (ev) {
+    var est = ev.target.closest && ev.target.closest('.est');
+    if (!est || est.classList.contains('on')) return;
+    var n = ests.indexOf(est);
+    if (n >= 0 && n !== act) ir(n);
+  });
 
   window.addEventListener('keydown', function (ev) {
     var k = ev.key;
