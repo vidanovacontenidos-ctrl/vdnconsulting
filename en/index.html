@@ -43,6 +43,11 @@
   "description": "Design studio for brand, web development, custom software, process automation, video production and digital marketing. Whoever designs it, builds it.",
   "telephone": "+5491125719820",
   "availableLanguage": ["es", "en"],
+  "areaServed": [
+    {"@type": "Country", "name": "Argentina"},
+    {"@type": "Country", "name": "Paraguay"},
+    {"@type": "Country", "name": "United States"}
+  ],
   "knowsAbout": ["Brand design",
     "Web development",
     "Custom software",
@@ -134,7 +139,7 @@ img{display:block;max-width:100%}
 /* entra entera: cortada deja de ser una firma y pasa a ser un error */
 .palabra{position:absolute;left:calc(34 * var(--s));top:calc(470 * var(--s));
   font-family:var(--disp);font-variation-settings:'wdth' 112;font-weight:700;
-  font-size:calc(234 * var(--s));line-height:1;letter-spacing:-.045em;
+  font-size:calc(212 * var(--s));line-height:1;letter-spacing:-.045em;
   /* la mezcla aditiva vive en .frente: suma siempre la misma luz, así se lee
      igual sobre la zona clara de la foto y sobre el negro de la notebook,
      donde antes desaparecía */
@@ -300,6 +305,11 @@ img{display:block;max-width:100%}
   width:calc(320 * var(--u))}
 #e3 .cab p{margin-top:calc(16 * var(--u));font-size:max(11px,calc(13.6 * var(--u)));
   line-height:1.5;color:rgba(236,234,228,.86)}
+/* la capacidad dicha en general: con qué se integra y qué se suma. No
+   nombra módulos ni documentos de ningún sistema en particular */
+#e3 .cab .integra{margin-top:calc(12 * var(--u));
+  font-size:max(10.5px,calc(12.2 * var(--u)));line-height:1.45;
+  color:rgba(236,234,228,.68)}
 /* el remate del circuito dice "tu aplicación andando": acá está una, hecha.
    48px de alto: es un enlace que se toca con el pulgar, no una nota al pie */
 #e3 .cab .ver{display:inline-flex;align-items:center;gap:7px;min-height:48px;
@@ -357,6 +367,12 @@ img{display:block;max-width:100%}
 .oficio p{margin-top:5px;font-size:max(11px,calc(12.8 * var(--u)));line-height:1.4;
   color:rgba(236,234,228,.66);max-width:80ch}
 
+/* el enlace al caso, dentro del renglón del servicio: no se agrega una
+   fila nueva, se aprovecha la que ya está */
+.oficio a.ver-of{display:inline-flex;align-items:center;gap:6px;
+  min-height:44px;color:var(--señal);white-space:nowrap}
+.oficio a.ver-of:hover{text-decoration:underline}
+.oficio a.ver-of:focus-visible{outline:2px solid var(--señal);outline-offset:3px}
 /* ---------- 5 · lo que dicen ---------- */
 #e5b .cab{position:absolute;left:calc(66 * var(--u));top:calc(186 * var(--u));
   width:calc(300 * var(--u))}
@@ -384,6 +400,8 @@ img{display:block;max-width:100%}
   font-size:max(12.5px,calc(14 * var(--u)));line-height:1.15}
 .quien em{display:block;font-style:normal;margin-top:3px;
   font-size:max(9.5px,calc(10.6 * var(--u)));color:rgba(236,234,228,.5);line-height:1.2}
+/* las estrellas quedan listas para cuando haya reseñas reales de Google:
+   hoy no se dibuja ninguna, porque no hay ninguna que mostrar */
 .estrellas{display:flex;gap:3px;margin-bottom:calc(10 * var(--u))}
 .estrellas svg{width:max(10px,calc(11 * var(--u)));height:auto;fill:var(--señal)}
 .res blockquote{margin:0;font-size:max(11.5px,calc(14.4 * var(--u)));line-height:1.48;
@@ -412,6 +430,31 @@ img{display:block;max-width:100%}
 .boton.hueco{border:1px solid rgba(236,234,228,.3);color:var(--luz)}
 .boton:focus-visible{outline:2px solid var(--señal);outline-offset:3px}
 .boton svg{width:16px;height:16px;flex:none}
+
+
+/* ---------- el cierre de la pantalla de contacto ----------
+   La mitad de abajo estaba vacía, y es la pantalla donde se decide escribir.
+   Acá van los datos en texto —no escondidos detrás de un botón—, porque un
+   número y un correo que se pueden leer y copiar valen más que un enlace, y
+   porque es la señal de contacto más barata que existe para el buscador. */
+#e5 .cierre{position:absolute;left:calc(66 * var(--u));right:calc(66 * var(--u));
+  bottom:calc(58 * var(--u));
+  padding-top:calc(26 * var(--u));border-top:1px solid rgba(236,234,228,.16);
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:calc(30 * var(--u))}
+#e5 .cierre h3{font-family:var(--disp);font-variation-settings:'wdth' 100;
+  font-weight:500;font-size:max(10px,calc(10.6 * var(--u)));letter-spacing:.17em;
+  text-transform:uppercase;color:rgba(242,226,122,.78);margin-bottom:calc(13 * var(--u))}
+#e5 .cierre ul{list-style:none}
+#e5 .cierre li + li{margin-top:calc(4 * var(--u))}
+#e5 .cierre a,#e5 .cierre span.dato{display:inline-flex;align-items:center;gap:7px;
+  min-height:44px;font-size:max(12.5px,calc(15 * var(--u)));line-height:1.3;
+  color:rgba(236,234,228,.9);transition:color .25s}
+#e5 .cierre a:hover{color:var(--señal)}
+#e5 .cierre a:focus-visible{outline:2px solid var(--señal);outline-offset:3px}
+#e5 .cierre a i{font-style:normal;color:rgba(236,234,228,.4);
+  transition:transform .25s var(--sale),color .25s}
+#e5 .cierre a:hover i{transform:translateX(3px);color:var(--señal)}
 
 /* ---------- indicador de estado ---------- */
 .puntos{position:absolute;right:calc(26 * var(--u));top:50%;transform:translateY(-50%);
@@ -449,7 +492,7 @@ img{display:block;max-width:100%}
    de la marca hace de progreso. Recién cuando termina se descubre la portada. */
 .carga{position:fixed;inset:0;z-index:50;background:var(--hondo);
   display:grid;place-items:center;
-  transition:opacity .75s var(--sale),visibility .75s}
+  transition:opacity .5s var(--sale),visibility .5s}
 .carga.fue{opacity:0;visibility:hidden;pointer-events:none}
 .carga-marca{width:min(250px,48vw)}
 .carga-marca svg{width:100%;height:auto;display:block;overflow:visible}
@@ -503,7 +546,7 @@ img{display:block;max-width:100%}
   .progreso{display:flex}
   .gesto{display:grid;animation:baja 2.2s ease-in-out infinite}
   .frente{height:calc(100vw * 810 / 1440 + 250px)}
-  .palabra{top:calc(100vw * 250 / 1440);left:18px;font-size:calc(228 * var(--s))}
+  .palabra{top:calc(100vw * 250 / 1440);left:18px;font-size:calc(199 * var(--s))}
 
   #e1 h1{left:18px;right:18px;width:auto;top:calc(env(safe-area-inset-top,0px) + 112px)}
   #e1 h1 span{font-size:min(27px,6.8vw);line-height:1.22}
@@ -522,6 +565,7 @@ img{display:block;max-width:100%}
   #e2 h2 span,#e3 h2 span,#e4 h2 span,#e5 h2 span{font-size:min(25px,6.2vw)}
   #e2 .cab p,#e3 .cab p{font-size:12.5px;margin-top:9px}
   #e3 .cab .ver{font-size:11px;margin-top:4px}
+  #e3 .cab .integra{font-size:11.5px;margin-top:8px}
 
   /* en celular la galería se apila: las hojas pasan a ser renglones */
   /* el lomo cerrado tiene que ser tocable: 44px de alto, y la galería crece
@@ -574,6 +618,14 @@ img{display:block;max-width:100%}
   #e5 .dice{left:18px;right:18px;width:auto;
     top:calc(env(safe-area-inset-top,0px) + 100px + min(168px,44vw) * 1.25 + 14px)}
   #e5 .dice p{font-size:13px;margin-top:12px}
+  /* en el celular el cierre se apila y pierde los rótulos: no hay alto para
+     tres columnas con título cada una */
+  #e5 .cierre{left:18px;right:18px;bottom:62px;padding-top:14px;
+    grid-template-columns:1fr;gap:0}
+  #e5 .cierre h3{display:none}
+  #e5 .cierre ul{display:flex;flex-wrap:wrap;gap:0 18px}
+  #e5 .cierre li + li{margin-top:0}
+  #e5 .cierre a,#e5 .cierre span.dato{font-size:13px;min-height:44px}
   /* el WhatsApp ya está fijo abajo: repetirlo acá es el mismo botón dos veces */
   #e5 .acciones{left:18px;right:18px;top:auto;bottom:6px}
   #e5 .acciones .boton.full{display:none}
@@ -604,8 +656,8 @@ img{display:block;max-width:100%}
 
 <main class="escena previo" id="escena" data-est="0">
 
-  <video class="plano on" id="p1" src="clip/hero.mp4" poster="fotos/hero-poster.jpg"
-         autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
+  <video class="plano on" id="p1" data-src="clip/hero.mp4" poster="fotos/hero-poster.jpg"
+         autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>
   <img class="plano" id="p2" src="fotos/fondo2.jpg" alt="" aria-hidden="true" loading="lazy">
   <div class="velo"></div>
 
@@ -656,7 +708,16 @@ img{display:block;max-width:100%}
       <h2 class="msk"><span>Selected work.</span></h2>
       <p><span class="raton">Each site opens as you pass over it.</span><span class="dedo">Drag your finger down the list: each site opens as you pass.</span></p>
     </div>
-    <div class="galeria" id="galeria"></div>
+    <div class="galeria" id="galeria">
+<div class="hoja on" tabindex="0" role="button" aria-label="Kingdom in Action" style="--img:url(capturas/kiaf.jpg)"><i class="toma"></i><span class="lomo">Kingdom in Action</span><span class="abre"><span class="dom">kingdominactionfamily.org</span><span class="tit">Kingdom in Action</span><span class="des">Mission across three countries, bilingual, with donations.</span><a class="ir" href="/trabajos/kingdom-in-action/">See the project →</a></span></div>
+<div class="hoja" tabindex="0" role="button" aria-label="Fernando Aragón" data-img="capturas/aragon.jpg"><i class="toma"></i><span class="lomo">Fernando Aragón</span><span class="abre"><span class="dom">fernandoaragonministries.com</span><span class="tit">Fernando Aragón</span><span class="des">Schedule, sermons and book catalogue.</span><a class="ir" href="/trabajos/fernando-aragon/">See the project →</a></span></div>
+<div class="hoja" tabindex="0" role="button" aria-label="COLANGUIL" data-img="capturas/colanguil.jpg"><i class="toma"></i><span class="lomo">COLANGUIL</span><span class="abre"><span class="dom">colanguilgroup.com</span><span class="tit">COLANGUIL</span><span class="des">Minerals, energy and logistics from San Juan.</span><a class="ir" href="/trabajos/colanguil/">See the project →</a></span></div>
+<div class="hoja" tabindex="0" role="button" aria-label="GourBar" data-img="capturas/gourbar.jpg"><i class="toma"></i><span class="lomo">GourBar</span><span class="abre"><span class="dom">gourbar.com</span><span class="tit">GourBar</span><span class="des">Menu, table booking and ordering on one screen.</span><a class="ir" href="/trabajos/gourbar/">See the project →</a></span></div>
+<div class="hoja" tabindex="0" role="button" aria-label="DIROSSI" data-img="capturas/dirossi.jpg"><i class="toma"></i><span class="lomo">DIROSSI</span><span class="abre"><span class="dom">dirrosivestidos.com</span><span class="tit">DIROSSI</span><span class="des">Dress rental, with catalogue and booking.</span><a class="ir" href="/trabajos/dirossi/">See the project →</a></span></div>
+<div class="hoja" tabindex="0" role="button" aria-label="Barrilete Estudio" data-img="capturas/barrilete.jpg"><i class="toma"></i><span class="lomo">Barrilete Estudio</span><span class="abre"><span class="dom">barriletestudio.com</span><span class="tit">Barrilete Estudio</span><span class="des">Animation studio: the Landriscina tales.</span><a class="ir" href="/trabajos/barrilete-estudio/">See the project →</a></span></div>
+<div class="hoja" tabindex="0" role="button" aria-label="Aberturas la Familia" data-img="capturas/aberturas.jpg"><i class="toma"></i><span class="lomo">Aberturas la Familia</span><span class="abre"><span class="dom">aberturaslafamilia.com</span><span class="tit">Aberturas la Familia</span><span class="des">Catalogue, glasswork and quotes over WhatsApp.</span><a class="ir" href="/trabajos/aberturas-la-familia/">See the project →</a></span></div>
+<div class="hoja" tabindex="0" role="button" aria-label="Lumbrera de la Moda" data-img="capturas/lumbrera.jpg"><i class="toma"></i><span class="lomo">Lumbrera de la Moda</span><span class="abre"><span class="dom">lumbreradelamoda.com</span><span class="tit">Lumbrera de la Moda</span><span class="des">Collection, looks and image consulting.</span><a class="ir" href="/trabajos/lumbrera-de-la-moda/">See the project →</a></span></div>
+</div>
   </section>
 
   <!-- ═══════ 3 · procesos ═══════ -->
@@ -664,6 +725,7 @@ img{display:block;max-width:100%}
     <div class="cab">
       <h2 class="msk"><span>What is still<br>done by hand.</span></h2>
       <p>An automation receives, validates, records and notifies. What remains is an application already running.</p>
+      <p class="integra">It builds on the systems the company already runs — its ERP, its inventory, its monitoring, its mail, its spreadsheets — and adds the modules its operation needs. If a system has an API or exports, it connects.</p>
       <a class="ver" href="/eslabon/">Eslabón, one of them <span aria-hidden="true">→</span></a>
     </div>
     <div class="circuito" id="circuito">
@@ -718,7 +780,7 @@ img{display:block;max-width:100%}
         <p>Sites designed and programmed to measure, on our own code.</p></div></div>
       <div class="oficio"><b>03</b><div>
         <span class="q">Custom software</span>
-        <p>Applications for internal operations: tracking, treasury, technical documentation.</p></div></div>
+        <p>Systems that bring areas working apart today into one application, built on what the company already runs.</p></div></div>
       <div class="oficio"><b>04</b><div>
         <span class="q"><em>Automation</em></span>
         <p>Processes still resolved by hand, carried end to end.</p></div></div>
@@ -728,39 +790,38 @@ img{display:block;max-width:100%}
       <div class="oficio"><b>06</b><div>
         <span class="q">Digital marketing</span>
         <p>Content and campaigns, measured on the site's own infrastructure.</p></div></div>
+      <div class="oficio"><b>07</b><div>
+        <span class="q">Editorial development</span>
+        <p>Books taken end to end: structure, code-generated typesetting, revisions and support through publication. <a class="ver-of" href="/trabajos/desarrollo-editorial/">How we do it <span aria-hidden="true">→</span></a></p></div></div>
     </div>
   </section>
 
   <!-- ═══════ 5 · lo que dicen ═══════ -->
-  <section class="est" id="e5b" aria-label="Clients">
+  <section class="est" id="e5b" aria-label="Clientes">
     <div class="cab">
-      <h2 class="msk"><span>What clients<br>say.</span></h2>
-      <p class="aviso">Sample text, to show the layout. Replaced with the real reviews from the studio’s Google profile before publishing.</p>
+      <h2 class="msk"><span>Who we<br>build for.</span></h2>
+      <p class="aviso">Reviews from the studio’s Google profile go on this screen as soon as they are published.</p>
     </div>
     <div class="resenas">
       <figure class="res">
-        <figcaption><span class="av">—</span><span class="quien">
-          <strong>Client name</strong><em>Company · date</em></span></figcaption>
-        <div class="estrellas" role="img" aria-label="Sample review"></div>
-        <blockquote>This is where the client’s Google review will go, word for word. None have been added yet.</blockquote>
+        <figcaption><span class="av">C</span><span class="quien">
+          <strong>COLANGUIL</strong><em>Minerals, energy and logistics · San Juan</em></span></figcaption>
+        <blockquote>Corporate site, and the operations system they run internally today.</blockquote>
       </figure>
       <figure class="res">
-        <figcaption><span class="av">—</span><span class="quien">
-          <strong>Client name</strong><em>Company · date</em></span></figcaption>
-        <div class="estrellas" role="img" aria-label="Sample review"></div>
-        <blockquote>This is where the client’s Google review will go, word for word. None have been added yet.</blockquote>
+        <figcaption><span class="av">K</span><span class="quien">
+          <strong>Kingdom in Action</strong><em>Non-profit · three countries</em></span></figcaption>
+        <blockquote>Bilingual site with online giving and an activity calendar.</blockquote>
       </figure>
       <figure class="res">
-        <figcaption><span class="av">—</span><span class="quien">
-          <strong>Client name</strong><em>Company · date</em></span></figcaption>
-        <div class="estrellas" role="img" aria-label="Sample review"></div>
-        <blockquote>This is where the client’s Google review will go, word for word. None have been added yet.</blockquote>
+        <figcaption><span class="av">G</span><span class="quien">
+          <strong>GourBar</strong><em>Hospitality · Paraguay</em></span></figcaption>
+        <blockquote>Menu, table booking and ordering solved on one screen.</blockquote>
       </figure>
       <figure class="res">
-        <figcaption><span class="av">—</span><span class="quien">
-          <strong>Client name</strong><em>Company · date</em></span></figcaption>
-        <div class="estrellas" role="img" aria-label="Sample review"></div>
-        <blockquote>This is where the client’s Google review will go, word for word. None have been added yet.</blockquote>
+        <figcaption><span class="av">L</span><span class="quien">
+          <strong>Lumbrera de la Moda</strong><em>Apparel · wholesale and retail</em></span></figcaption>
+        <blockquote>Collection, looks and image consulting, with WhatsApp ordering.</blockquote>
       </figure>
     </div>
   </section>
@@ -779,6 +840,30 @@ img{display:block;max-width:100%}
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2m0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.24 8.23m4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.44-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42-.14 0-.31-.03-.47-.03-.17 0-.44.06-.67.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.02 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.17-.48-.29"/></svg>
         Message on WhatsApp</a>
       <a class="boton hueco" href="mailto:hola@estudiovnd.com">By email</a>
+    </div>
+    <div class="cierre">
+      <div>
+        <h3>Write</h3>
+        <ul>
+          <li><a href="https://wa.me/5491125719820" target="_blank" rel="noopener">+54 9 11 2571 9820 <i>↗</i></a></li>
+          <li><a href="mailto:hola@estudiovnd.com">hola@estudiovnd.com <i>↗</i></a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Follow</h3>
+        <ul>
+          <!-- PENDIENTE: confirmar los usuarios reales de las dos cuentas -->
+          <li><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram <i>↗</i></a></li>
+          <li><a href="https://youtube.com/" target="_blank" rel="noopener">YouTube <i>↗</i></a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>The product</h3>
+        <ul>
+          <li><a href="/eslabon/">Eslabón <i>↗</i></a></li>
+          <li><span class="dato">Our own software, in production</span></li>
+        </ul>
+      </div>
     </div>
   </section>
 
@@ -827,16 +912,16 @@ img{display:block;max-width:100%}
     ['aberturas','aberturaslafamilia.com','Aberturas la Familia','Catalogue, glasswork and quotes over WhatsApp.',''],
     ['lumbrera','lumbreradelamoda.com','Lumbrera de la Moda','Collection, looks and image consulting.','']
   ];
-  /* cinco estrellas por reseña, dibujadas una sola vez */
-  var ESTRELLA = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2l2.86 6.1 6.54.88-4.76 4.63L17.8 20.4 12 17.2 6.2 20.4l1.16-6.59L2.6 9.18l6.54-.88z"/></svg>';
-  [].slice.call(document.querySelectorAll('.estrellas')).forEach(function (e) {
-    e.innerHTML = new Array(6).join(ESTRELLA);
-  });
 
   var galeria = document.getElementById('galeria');
   var hojas = [];
+  /* Si el build ya dejó las hojas escritas en el HTML, se usan esas: el texto
+     de los ocho trabajos tiene que estar en el documento servido, no aparecer
+     después por JS. En el artefacto, donde no hay build, se arman acá. */
+  var previas = galeria.querySelectorAll('.hoja');
   SITIOS.forEach(function (st, k) {
     var vivo = !!st[4];
+    if (previas.length === SITIOS.length) { hojas.push(previas[k]); return; }
     var h = document.createElement('div');
     h.className = 'hoja' + (k === 0 ? ' on' : '');
     h.tabIndex = 0;
@@ -1110,7 +1195,9 @@ img{display:block;max-width:100%}
   var arranque = Date.now();
   /* el trazo cierra a 1,45 s: antes de eso no se sale, aunque la página ya
      esté lista. Más que eso es hacer esperar al que ya llegó. */
-  var MINIMO = QUIETO ? 200 : 1500;
+  /* 1500 ms más los 750 de la transición daban 2,4 s de negro antes de la
+     primera palabra. El logo se dibuja igual; el que llega no espera. */
+  var MINIMO = QUIETO ? 200 : 900;
   var saliendo = false;
 
   function salir() {
@@ -1118,21 +1205,32 @@ img{display:block;max-width:100%}
     saliendo = true;
     setTimeout(function () {
       carga.classList.add('fue');
-      requestAnimationFrame(function () { requestAnimationFrame(arrancar); });
+      requestAnimationFrame(function () {
+        requestAnimationFrame(function () { arrancar(); despues(); });
+      });
     }, Math.max(0, MINIMO - (Date.now() - arranque)));
   }
 
+  /* Ya no se espera al video: es un megabyte, y detrás del póster no se nota
+     que todavía no arrancó. Lo único que tiene que estar antes de descubrir
+     la portada son las tipografías, porque el texto sí se ve saltar. */
   var listo = [];
   if (document.fonts && document.fonts.ready) listo.push(document.fonts.ready);
-  listo.push(new Promise(function (ok) {
-    /* el video avisa con loadeddata, no con load */
-    if (p1.readyState >= 2) return ok();
-    p1.addEventListener('loadeddata', ok, { once: true });
-    p1.addEventListener('error', ok, { once: true });
-  }));
   Promise.all(listo).then(salir, salir);
   /* si algo no carga nunca, la página entra igual */
   setTimeout(salir, 5000);
+
+  /* Lo pesado entra después de que la portada ya se ve: el video de fondo y
+     las siete capturas que no están abiertas. Antes los quince pedidos salían
+     todos juntos y la primera palabra llegaba detrás de dos megabytes. */
+  function despues() {
+    var v = document.getElementById('p1');
+    if (v && v.dataset.src && !v.src) { v.src = v.dataset.src; v.load(); }
+    [].slice.call(document.querySelectorAll('.hoja[data-img]')).forEach(function (h) {
+      h.style.setProperty('--img', 'url(' + h.dataset.img + ')');
+      h.removeAttribute('data-img');
+    });
+  }
 })();
 </script>
 </body>

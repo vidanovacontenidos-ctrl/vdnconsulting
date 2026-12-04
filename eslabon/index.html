@@ -196,6 +196,14 @@ tr.hl td{animation:resalta 1.1s ease-out}
 .tile.sincro{animation:respira 1.1s ease-in-out infinite}
 @keyframes respira{0%,100%{border-color:var(--bd)}50%{border-color:rgba(242,113,28,.5)}}
 </style>
+<nav class="vuelta" aria-label="Volver al sitio">
+  <a class="atras" href="/">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+    <span>VND&nbsp;Studio<b> · volver al sitio</b></span></a>
+  <a class="wsp" href="https://wa.me/5491125719820" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.8 14.17c-.24.68-1.42 1.3-1.95 1.34-.5.04-.97.22-3.27-.68-2.75-1.08-4.5-3.88-4.64-4.06-.13-.18-1.1-1.47-1.1-2.8 0-1.33.7-1.98.95-2.25.24-.27.53-.34.7-.34.18 0 .35 0 .5.01.17.01.39-.06.6.46.24.57.8 1.96.87 2.1.07.14.11.3.02.49-.09.18-.13.3-.26.46-.13.16-.28.35-.4.47-.13.13-.27.28-.12.54.15.27.67 1.1 1.43 1.78.98.87 1.8 1.14 2.07 1.27.26.13.42.11.57-.07.15-.18.66-.77.84-1.03.17-.27.35-.22.58-.13.24.09 1.5.71 1.76.84.26.13.43.2.5.3.06.12.06.67-.18 1.35z"/></svg>
+    WhatsApp</a>
+</nav>
 <header class="hero band">
   <div class="in">
     <div class="cab">
@@ -250,6 +258,28 @@ tr.hl td{animation:resalta 1.1s ease-out}
 .btn{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 15px;border-radius:10px;border:1px solid var(--bd);background:var(--surf);cursor:pointer;font-weight:600;font-size:14.5px;white-space:nowrap;box-shadow:var(--sombra);transition:background .15s,border-color .15s}
 .btn:hover{border-color:#4A443B}.btn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .btn.p{background:var(--azul);border-color:var(--azul);color:#16140F}.btn.p:hover{filter:brightness(1.08)}.btn.s{height:32px;padding:0 11px;font-size:13.5px;border-radius:8px}
+/* Volver y escribir: desde esta página no había salida — ni al sitio ni al
+   WhatsApp. La barra queda pegada arriba y no tapa nada: 56px de alto. */
+.vuelta{position:sticky;top:0;z-index:60;display:flex;align-items:center;
+  justify-content:space-between;gap:12px;height:56px;padding:0 max(5vw,16px);
+  background:rgba(12,11,10,.82);backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--site-bd)}
+.vuelta a{display:inline-flex;align-items:center;gap:9px;min-height:44px;
+  text-decoration:none;color:var(--site-ink);font-size:14.5px;font-weight:600}
+.vuelta .atras{color:var(--site-ink-2);font-weight:500}
+.vuelta .atras:hover{color:var(--site-ink)}
+.vuelta .atras svg{width:15px;height:15px;fill:none;stroke:currentColor;
+  stroke-width:2;stroke-linecap:round;stroke-linejoin:round;
+  transition:transform .25s cubic-bezier(.22,1,.36,1)}
+.vuelta .atras:hover svg{transform:translateX(-3px)}
+.vuelta .wsp{padding:0 16px;border-radius:99px;background:var(--site-ink);
+  color:#101010;font-weight:700}
+.vuelta .wsp svg{width:16px;height:16px;flex:none}
+.vuelta :focus-visible{outline:2px solid var(--naranja);outline-offset:3px}
+@media (max-width:560px){
+  .vuelta .atras b{display:none}
+  .vuelta .wsp{padding:0 14px;font-size:14px}
+}
 /* en pantalla táctil todo lo que se toca llega a 44px: el dedo no apunta como
    el mouse, y la mitad de los visitantes de esta página van a entrar del celular */
 @media (pointer:coarse){
