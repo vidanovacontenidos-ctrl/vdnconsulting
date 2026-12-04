@@ -16,5 +16,15 @@
 /marca/*
   Cache-Control: public, max-age=31536000, immutable
 
+/tipos/*
+  Cache-Control: public, max-age=31536000, immutable
+  Access-Control-Allow-Origin: *
+
 /index.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/eslabon/index.html
   Cache-Control: public, max-age=0, must-revalidate

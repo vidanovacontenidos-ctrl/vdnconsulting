@@ -2,15 +2,24 @@ VND STUDIO — paquete para publicar
 ==================================
 
 QUÉ HAY ACÁ
-  index.html        la página entera, un solo archivo
-  clip/hero.mp4     el video del fondo (1,0 MB)
-  fotos/            el primer cuadro del video, el retrato y el fondo de las
-                    pantallas del medio
-  capturas/         las ocho capturas de los sitios
-  marca/            íconos y la imagen que se ve al compartir el link
-  _headers          caché y seguridad (lo lee Cloudflare, no se toca)
-  robots.txt        permite indexar todo
-  sitemap.xml       una sola URL, la portada
+  index.html          el sitio en español (la portada)
+  en/index.html       el sitio en inglés
+  eslabon/index.html  la página de Eslabón, en español
+  clip/ fotos/ capturas/ marca/ tipos/   el material, compartido por las páginas
+  _headers            caché y seguridad (lo lee Cloudflare, no se toca)
+  robots.txt          permite indexar todo
+  sitemap.xml         las tres URLs, con las versiones de idioma declaradas
+
+  Todo viaja adentro: las tipografías también. El sitio no le pide nada a
+  ningún tercero, así que carga igual de rápido en cualquier red.
+
+LOS DOS IDIOMAS
+  estudiovnd.com/      español
+  estudiovnd.com/en/   inglés
+  Cada una declara a la otra con hreflang, y las dos declaran el español como
+  versión por defecto. Así Google indexa las dos por separado y le muestra la
+  que corresponde a cada país, en vez de elegir una y descartar la otra.
+  El selector de idioma está arriba a la derecha, al lado del WhatsApp.
 
 SUBIRLO A CLOUDFLARE PAGES
   1. cloudflare.com -> Workers & Pages -> Create -> Pages
@@ -19,22 +28,30 @@ SUBIRLO A CLOUDFLARE PAGES
   4. Deploy. Queda en vnd-studio.pages.dev
   5. Custom domains -> agregás estudiovnd.com y Cloudflare te dice qué DNS poner
 
-ANTES DE SALIR EN SERIO — CUATRO COSAS
-  1. El dominio. Todo el paquete dice https://estudiovnd.com. Si el que compraste
-     tiene otra terminación (.com.ar, .studio, .ar), hay que reemplazarlo en
-     index.html (6 veces), robots.txt y sitemap.xml.
-  2. El correo. index.html tiene hola@estudiovnd.com en el botón "Por correo".
-     Si esa casilla no existe todavía, hay que crearla o cambiar la dirección.
-  3. Las reseñas. La pantalla "Clientes" tiene textos de ejemplo y lo dice en
-     pantalla. Cuando estén las reales se reemplazan y se saca ese aviso.
-  4. La marca. El paquete VDN_Studio que tenías dibuja las letras V-D-N en ese
-     orden: monograma, favicons, firma de email y portada social. Nada de eso
-     sirve para VND. Los íconos de marca/ los armé en Archivo para que la página
-     no saliera sin ícono, pero el monograma hay que redibujarlo en serio.
+  Para actualizar el sitio después: mismo proyecto -> "Create new deployment"
+  -> arrastrás la carpeta de nuevo. La versión anterior queda guardada y se
+  puede volver a ella con un clic.
 
-LO QUE YA ESTÁ BIEN
-  WhatsApp: +54 9 11 2571 9820, en la barra y en el cierre.
-  Los cuatro dominios sin registrar aparecen como "Dominio en trámite" y no son
-  links. Cuando se registren, se convierten en links.
+DESPUÉS DE PUBLICAR, PARA GOOGLE
+  1. Google Search Console -> agregás la propiedad estudiovnd.com
+  2. Verificás el dominio con el registro TXT que te da (se pone en Cloudflare)
+  3. Sitemaps -> cargás  sitemap.xml
+  4. Inspección de URLs -> pedís indexación de  /  , de  /en/  y de  /eslabon/
+  Sin esto Google puede tardar semanas en encontrarte. Con esto, días.
+
+SI LA TERMINACIÓN DEL DOMINIO NO ES .com
+  No se edita ningún archivo a mano. Se corre:
+      python3 construir.py tudominio.loquesea
+  y el paquete entero sale re-sellado: canonical, hreflang, etiquetas de
+  compartir, sitemap y robots.
+
+ANTES DE SALIR EN SERIO
+  1. El correo. Las dos páginas del sitio tienen hola@estudiovnd.com en
+     "Por correo". Esa casilla hay que crearla, o cambiar la dirección.
+  2. Las reseñas. La pantalla de Clientes tiene textos de ejemplo y lo dice en
+     pantalla, en los dos idiomas. Se reemplazan por las reales y se saca el
+     aviso.
+  3. El logo de COLANGUIL. En la página de Eslabón el nombre va en tipografía
+     hasta que llegue el archivo oficial.
 
 Sitio creado por VNDSTUDIO by Cesar Notario · v1.0
