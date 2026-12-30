@@ -1,0 +1,72 @@
+CÓMO CARGAR UNA NOTEBOOK
+========================
+
+Todo el catálogo sale de un solo archivo: equipos.json, en esta carpeta.
+La página lo lee cada vez que alguien entra. No hay que rearmar el sitio:
+editás el archivo, lo subís, y en el próximo deploy ya está.
+
+PASO 1 · las fotos
+  Van en  equipos/fotos/  con un nombre sin espacios ni acentos.
+  Ejemplo:  lenovo-t480-1.jpg   lenovo-t480-2.jpg
+  Entre 1 y 5 fotos por equipo. La primera es la que se ve en la lista.
+  Sacalas con la pantalla encendida y con luz pareja; de frente, abierta
+  en 90 grados, y una del teclado. Si tiene una marca o un golpe, sacale
+  una foto también: se vende mejor lo que se muestra entero.
+
+PASO 2 · el equipo
+  Agregá un bloque como este adentro de "equipos", separado por una coma
+  del anterior:
+
+  {
+    "id": "lenovo-t480",
+    "marca": "Lenovo",
+    "modelo": "ThinkPad T480",
+    "tipo": "usada",
+    "precio": 420000,
+    "moneda": "ARS",
+    "estado": "disponible",
+    "condicion": "Usada, muy buen estado",
+    "procesador": "Intel Core i5 8250U",
+    "memoria": "16 GB",
+    "disco": "SSD 512 GB",
+    "pantalla": "14\" Full HD",
+    "sistema": "Windows 11 Pro",
+    "bateria": "Cambiada, autonomía 5 h",
+    "extras": "Cargador original. Docking opcional.",
+    "nota": "Lo que quieras aclarar en una o dos líneas.",
+    "fotos": ["lenovo-t480-1.jpg", "lenovo-t480-2.jpg"]
+  }
+
+QUÉ SIGNIFICA CADA COSA
+  id         un nombre corto y único, sin espacios. No se muestra.
+  marca      "HP", "Lenovo", "Dell"… Escribila siempre igual: cada forma
+             distinta de escribirla crea un botón de filtro aparte.
+  tipo       "nueva" o "usada". Es lo que arma el filtro de condición.
+  precio     sólo el número, sin puntos ni signo peso. 420000, no $420.000
+  moneda     "ARS" o "USD"
+  estado     "disponible", "reservado" o "vendido"
+             Los vendidos quedan en la lista, en gris y al final: muestran
+             que vendés de verdad, y no se pueden consultar.
+  condicion  en una línea: "Nueva", "Usada, impecable", "Usada con detalles"
+  nota       opcional. Si no tenés nada que aclarar, borrá esa línea.
+
+  Cualquiera de las líneas de ficha técnica que no tengas, borrala: la
+  página no muestra los campos vacíos. Lo que no se sabe, no se inventa.
+
+LOS FILTROS SE ARMAN SOLOS
+  No hay que tocar nada. La página mira qué equipos hay cargados y arma los
+  botones con eso: si subís un Acer, aparece el botón Acer; si se venden
+  todas las nuevas, el botón Nuevas sigue estando porque el equipo sigue en
+  la lista. Un filtro que no tiene nada detrás no se muestra.
+
+PASO 3 · la fecha
+  Cambiá "actualizado" por la fecha de hoy, así: "2026-12-23"
+  Se muestra abajo de la lista. Un catálogo sin fecha no da confianza.
+
+CUANDO VENDÉS UNA
+  Cambiá su "estado" a "vendido". No la borres.
+
+ANTES DE SUBIR
+  Pegá el contenido de equipos.json en  jsonlint.com  y fijate que diga
+  "Valid JSON". Una coma de más y la página no muestra nada. Es el único
+  error que puede romperla.

@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<base href="/equipos/">
+<meta name="theme-color" content="#F3F2EE">
+<meta name="description" content="Notebooks usadas y nuevas con ficha técnica completa, fotos reales y precio a la vista. Consulta por WhatsApp.">
+<meta name="author" content="VND Conectando Valores">
+<link rel="canonical" href="https://estudiovnd.com/equipos/">
+
+<link rel="icon" href="/marca/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/marca/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/marca/favicon_32.png">
+<link rel="apple-touch-icon" href="/marca/icono-180.png">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VND Conectando Valores">
+<meta property="og:locale" content="es_AR">
+<meta property="og:url" content="https://estudiovnd.com/equipos/">
+<meta property="og:title" content="Equipos en venta · nuevos y usados">
+<meta property="og:description" content="Notebooks usadas y nuevas con ficha técnica completa, fotos reales y precio a la vista. Consulta por WhatsApp.">
+<meta property="og:image" content="https://estudiovnd.com/marca/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image:alt" content="Equipos en venta">
+<meta name="twitter:title" content="Equipos en venta · nuevos y usados">
+<meta name="twitter:description" content="Notebooks usadas y nuevas con ficha técnica completa, fotos reales y precio a la vista. Consulta por WhatsApp.">
+<meta name="twitter:image" content="https://estudiovnd.com/marca/og.jpg">
+
+<style>
+/* Las tipografías viajan con el sitio, no se piden a Google: una petición menos,
+   carga más rápida, y nada que se caiga si el visitante está en una red que
+   bloquea dominios de terceros. */
+@font-face{font-family:'Archivo';font-style:normal;font-display:swap;
+  font-weight:100 900;font-stretch:62% 125%;
+  src:url(/tipos/archivo.woff2) format('woff2-variations');
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Archivo';font-style:normal;font-display:swap;
+  font-weight:100 900;font-stretch:62% 125%;
+  src:url(/tipos/archivo-ext.woff2) format('woff2-variations');
+  unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Onest';font-style:normal;font-display:swap;font-weight:100 900;
+  src:url(/tipos/onest.woff2) format('woff2-variations');
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Onest';font-style:normal;font-display:swap;font-weight:100 900;
+  src:url(/tipos/onest-ext.woff2) format('woff2-variations');
+  unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+
+/* ---------- ajustes del cambio de paleta ----------
+   En oscuro las fotos se apagaban; en claro se lavan hacia el crema. */
+.hoja,.eq .foto,.tarjeta{border:1px solid rgba(var(--tinta),.13)}
+.hoja i.toma{filter:grayscale(1) contrast(.9) brightness(1.08);opacity:.42}
+.hoja.on i.toma{filter:none;opacity:1}
+img.sombra,.captura img{box-shadow:0 1px 3px rgba(var(--tinta),.08)}
+.inf-atras{display:inline-block;width:22px;height:22px;vertical-align:-5px;margin-right:9px;opacity:.85}
+</style>
+<title>Equipos en venta — VND Conectando Valores</title>
+<style>
+:root{
+  /* la paleta del logo nuevo: crema, verde profundo, dorado y terracota */
+  --hondo:#F3F2EE;--paño:#FFFFFF;--luz:#0B3326;--señal:#A85538;
+  --tinta:11,51,38;--suelo:243,242,238;--pano:255,255,255;--seña:168,85,56;
+  --disp:'Archivo',system-ui,sans-serif;
+  --texto:'Onest',system-ui,-apple-system,sans-serif;
+  --sale:cubic-bezier(.33,1,.68,1);
+  color-scheme:light;
+}
+*{margin:0;padding:0;box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--hondo);color:var(--luz);font-family:var(--texto);
+  font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.in{max-width:980px;margin:0 auto;
+  padding-left:max(20px,env(safe-area-inset-left,0px));
+  padding-right:max(20px,env(safe-area-inset-right,0px))}
+
+/* la barra de vuelta, igual que en Eslabón: desde una página de trabajo
+   siempre se puede volver al sitio y siempre se puede escribir */
+.vuelta{position:sticky;top:0;z-index:20;height:56px;
+  background:rgba(var(--suelo),.86);backdrop-filter:blur(14px);
+  border-bottom:1px solid rgba(var(--tinta),.12)}
+.vuelta .in{height:100%;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.vuelta a{display:inline-flex;align-items:center;gap:8px;min-height:44px;
+  font-size:14.5px;font-weight:600}
+.vuelta .atras{color:rgba(var(--tinta),.66);font-weight:500}
+/* en el teléfono se cae el nombre de la marca, no la palabra «volver» */
+.vuelta .atras b{color:var(--luz);font-weight:700}
+.vuelta .atras i{font-style:normal}
+@media (max-width:560px){.vuelta .atras i{display:none}}
+.vuelta .atras:hover{color:var(--luz)}
+.vuelta .wsp{padding:0 16px;border-radius:99px;background:var(--luz);color:var(--hondo);font-weight:700}
+.vuelta :focus-visible{outline:2px solid var(--señal);outline-offset:3px}
+
+header.cab{padding:clamp(40px,7vw,86px) 0 clamp(26px,4vw,40px)}
+.rubro{display:block;font-family:var(--disp);font-weight:500;
+  font-size:max(10.5px,11.5px);letter-spacing:.17em;text-transform:uppercase;
+  color:rgba(var(--seña),.82);margin-bottom:16px}
+h1{font-family:var(--disp);font-variation-settings:'wdth' 96;font-weight:400;
+  font-size:clamp(30px,6.4vw,54px);line-height:1.08;letter-spacing:-.02em;
+  text-transform:uppercase;text-wrap:balance}
+.resumen{margin-top:18px;font-size:clamp(16px,2.1vw,20px);line-height:1.5;
+  color:rgba(var(--tinta),.88);max-width:62ch}
+.toma{margin:clamp(22px,4vw,40px) 0 0;border-radius:10px;overflow:hidden;
+  background:var(--paño);border:1px solid rgba(var(--tinta),.1)}
+.toma img{width:100%;height:auto}
+
+/* la barra pegada arriba mide 56px: sin este margen, un salto con ancla
+   deja el título de la sección debajo de la barra */
+section.bloque{scroll-margin-top:68px;padding:clamp(26px,4vw,44px) 0;
+  border-top:1px solid rgba(var(--tinta),.12)}
+h2{font-family:var(--disp);font-variation-settings:'wdth' 100;font-weight:500;
+  font-size:max(10.5px,11.5px);letter-spacing:.17em;text-transform:uppercase;
+  color:rgba(var(--seña),.82);margin-bottom:16px}
+.bloque p{max-width:66ch;color:rgba(var(--tinta),.9)}
+.bloque p + p{margin-top:14px}
+.bloque ul{list-style:none;max-width:66ch}
+.bloque li{padding:13px 0;border-bottom:1px solid rgba(var(--tinta),.1);
+  color:rgba(var(--tinta),.9)}
+.bloque li:first-child{padding-top:0}
+.bloque li:last-child{border-bottom:0}
+.tecnico li{display:flex;gap:11px;align-items:baseline;
+  font-size:15px;color:rgba(var(--tinta),.78)}
+.tecnico li::before{content:"";flex:none;width:5px;height:5px;border-radius:50%;
+  background:var(--señal);opacity:.7;transform:translateY(-2px)}
+
+.ir{display:inline-flex;align-items:center;gap:9px;min-height:48px;
+  padding:0 22px;border-radius:99px;background:var(--señal);color:var(--hondo);
+  font-weight:700;font-size:15px;margin-top:6px}
+.ir.pend{background:none;border:1px solid rgba(var(--tinta),.26);
+  color:rgba(var(--tinta),.58);font-weight:500;cursor:default}
+.ir:focus-visible{outline:2px solid var(--señal);outline-offset:3px}
+
+.cierre{padding:clamp(34px,5vw,60px) 0;border-top:1px solid rgba(var(--tinta),.12)}
+.cierre h3{font-family:var(--disp);font-variation-settings:'wdth' 96;font-weight:400;
+  font-size:clamp(22px,3.6vw,32px);line-height:1.12;text-transform:uppercase;
+  letter-spacing:-.015em}
+.cierre p{margin-top:12px;max-width:58ch;color:rgba(var(--tinta),.82)}
+.cierre .acc{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px;align-items:center}
+.cierre .wsp{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;
+  border-radius:99px;background:var(--luz);color:var(--hondo);font-weight:700;font-size:15px}
+.cierre .otro{display:inline-flex;align-items:center;gap:8px;min-height:48px;
+  color:rgba(var(--tinta),.72);font-size:15px}
+.cierre .otro:hover{color:var(--señal)}
+.cierre a:focus-visible{outline:2px solid var(--señal);outline-offset:3px}
+
+footer.sello{padding:20px 0 calc(24px + env(safe-area-inset-bottom,0px));
+  border-top:1px solid rgba(var(--tinta),.1)}
+footer.sello .in{font-size:11px;letter-spacing:.1em;color:rgba(var(--tinta),.62)}
+
+/* ---------- la muestra del libro ----------
+   Simple a propósito: el objeto terminado arriba, dos páginas de adentro
+   abajo y la edición en el otro idioma al final. No es una galería. */
+.muestra .bajada{max-width:62ch;color:rgba(var(--tinta),.88);margin-bottom:28px}
+.lam{margin:0}
+.lam img{width:100%;height:auto;border-radius:8px;
+  background:var(--paño);border:1px solid rgba(var(--tinta),.1)}
+.lam figcaption,.tomos figcaption{margin-top:12px;font-size:14px;line-height:1.5;
+  color:rgba(var(--tinta),.68);max-width:60ch}
+/* las dos tapas vienen recortadas, sin fondo: se apoyan sobre el negro de la
+   página y se pisan un poco, como dos libros parados juntos */
+.tomos{margin:0}
+/* El conmutador de idioma. Dos tomos en pantalla, no cuatro: el mismo libro
+   cambia de idioma en el lugar, y ahí se ve que la retícula no se movió.
+   Son radios de verdad, sin JavaScript: andan con el teclado y andan igual
+   con el movimiento reducido, donde se va el fundido pero no el cambio. */
+.sel-idioma{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.idiomas{display:flex;gap:4px;padding:4px;border-radius:99px;width:fit-content;
+  border:1px solid rgba(var(--tinta),.16);background:rgba(var(--pano),.6)}
+.idiomas label{display:inline-flex;align-items:center;justify-content:center;
+  min-height:44px;min-width:92px;padding:0 18px;border-radius:99px;cursor:pointer;
+  font-family:var(--disp);font-weight:600;font-size:13.5px;letter-spacing:.08em;
+  text-transform:uppercase;color:rgba(var(--tinta),.6);
+  transition:background .3s var(--sale),color .3s var(--sale)}
+.idiomas label:hover{color:var(--luz)}
+#lib-es:checked ~ .idiomas label[for="lib-es"],
+#lib-en:checked ~ .idiomas label[for="lib-en"]{background:var(--señal);color:var(--hondo)}
+#lib-es:focus-visible ~ .idiomas label[for="lib-es"],
+#lib-en:focus-visible ~ .idiomas label[for="lib-en"]{outline:2px solid var(--señal);
+  outline-offset:3px}
+/* las dos caras ocupan la misma celda: el alto no salta al cambiar */
+.pila{display:grid;margin-top:clamp(10px,2vw,20px)}
+.cara{grid-area:1/1;display:flex;align-items:flex-end;justify-content:center;
+  gap:clamp(10px,2.4vw,30px);
+  transition:opacity .45s var(--sale),transform .45s var(--sale)}
+.cara img{width:min(34%,250px);height:auto;border:0;background:none;
+  filter:drop-shadow(0 22px 38px rgba(0,0,0,.62))}
+#lib-en:checked ~ .pila .es,
+#lib-es:checked ~ .pila .en{opacity:0;visibility:hidden;transform:scale(.97)}
+@media (max-width:560px){.cara img{width:min(44%,180px)}}
+.pares{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2.6vw,26px);
+  margin-top:clamp(20px,3vw,32px)}
+@media (max-width:680px){.pares{grid-template-columns:1fr}}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+<style>
+/* ---------- el catálogo ---------- */
+/* buscador y orden */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);
+  clip-path:inset(50%);white-space:nowrap}
+.barra-cat{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+.buscador{flex:1 1 240px;display:flex}
+.buscador input{width:100%;min-height:48px;padding:0 16px;border-radius:10px;
+  border:1px solid rgba(var(--tinta),.18);background:rgba(var(--pano),.6);
+  color:var(--luz);font:400 15px/1 var(--texto)}
+.buscador input::placeholder{color:rgba(var(--tinta),.42)}
+.buscador input:focus-visible{outline:2px solid var(--señal);outline-offset:1px}
+.ordenar select{min-height:48px;padding:0 34px 0 14px;border-radius:10px;
+  border:1px solid rgba(var(--tinta),.18);background:rgba(var(--pano),.6);
+  color:var(--luz);font:500 14.5px/1 var(--texto);cursor:pointer;
+  appearance:none;-webkit-appearance:none;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ECEAE4' stroke-width='2' stroke-linecap='round'><path d='M6 9l6 6 6-6'/></svg>");
+  background-repeat:no-repeat;background-position:right 11px center;background-size:15px}
+.ordenar select:focus-visible{outline:2px solid var(--señal);outline-offset:1px}
+
+/* en escritorio los filtros van en columna al costado, como en cualquier
+   tienda: se ven todos de una y la lista queda al lado */
+.catalogo{display:grid;gap:clamp(16px,2.4vw,28px)}
+@media (min-width:901px){
+  .catalogo{grid-template-columns:234px minmax(0,1fr);align-items:start}
+  .filtro{position:sticky;top:72px;max-height:calc(100dvh - 96px);overflow-y:auto;
+    scrollbar-width:thin}
+}
+.cuenta-esc{margin-bottom:12px}
+@media (max-width:900px){.cuenta-esc{display:none}}
+
+.limpiar{margin-top:4px;min-height:44px;padding:0 15px;border-radius:99px;
+  border:1px solid rgba(var(--tinta),.22);background:none;cursor:pointer;
+  color:rgba(var(--tinta),.78);font:500 13.5px/1 var(--texto);align-self:flex-start}
+.limpiar:hover{color:var(--luz);border-color:rgba(var(--tinta),.45)}
+.limpiar:focus-visible{outline:2px solid var(--señal);outline-offset:3px}
+
+.filtro{margin-bottom:clamp(18px,3vw,28px)}
+.filtro > summary{display:none}
+.filtro .grupos{display:flex;flex-direction:column;gap:13px}
+@media (max-width:900px){
+  /* plegado: el primer equipo entra en pantalla sin desplazar */
+  .filtro{border:1px solid rgba(var(--tinta),.16);border-radius:12px;
+    background:rgba(var(--pano),.5)}
+  .filtro > summary{display:flex;align-items:center;gap:10px;min-height:50px;
+    padding:0 16px;cursor:pointer;list-style:none;
+    font:600 14.5px/1 var(--texto);color:var(--luz)}
+  .filtro > summary::-webkit-details-marker{display:none}
+  .filtro > summary .lupa{font-size:17px;color:rgba(var(--seña),.85)}
+  .filtro > summary em{margin-left:auto;font-style:normal;font-size:13px;
+    color:rgba(var(--tinta),.52)}
+  .filtro > summary:focus-visible{outline:2px solid var(--señal);outline-offset:-2px}
+  .filtro[open] > summary{border-bottom:1px solid rgba(var(--tinta),.14)}
+  .filtro .grupos{padding:14px 16px 16px}
+  .filtro .cuenta{display:none}
+}
+.grupo-f{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.rot-f{flex:none;min-width:86px;font-family:var(--disp);font-weight:500;font-size:11px;
+  letter-spacing:.17em;text-transform:uppercase;color:rgba(var(--seña),.78)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.cuenta{font-size:13px;color:rgba(var(--tinta),.52)}
+@media (max-width:520px){.rot-f{min-width:0;width:100%}}
+.filtro button{min-height:44px;padding:0 16px;border-radius:99px;cursor:pointer;
+  border:1px solid rgba(var(--tinta),.2);background:none;color:rgba(var(--tinta),.72);
+  font:600 13.5px/1 var(--disp);letter-spacing:.06em;text-transform:uppercase;
+  transition:background .25s,color .25s,border-color .25s}
+.filtro button:hover{color:var(--luz);border-color:rgba(var(--tinta),.4)}
+.filtro button[aria-pressed=true]{background:var(--señal);border-color:var(--señal);
+  color:var(--hondo)}
+/* "Todos" puesto no es una elección, es el estado de reposo: va en neutro.
+   Así el amarillo aparece sólo donde el visitante efectivamente filtró. */
+.filtro button.todo[aria-pressed=true]{background:rgba(var(--tinta),.15);
+  border-color:transparent;color:var(--luz)}
+.filtro button.todo[aria-pressed=true] i{color:rgba(var(--tinta),.5)}
+.filtro button:focus-visible{outline:2px solid var(--señal);outline-offset:3px}
+.filtro button i{font-style:normal;margin-left:6px;font-size:11.5px;
+  color:rgba(var(--tinta),.45)}
+.filtro button[aria-pressed=true] i{color:rgba(18,17,16,.6)}
+.filtro button[disabled]{opacity:.35;cursor:not-allowed}
+.filtro .chips{max-width:100%}
+
+/* el .bloque ul de la hoja de estilos base limita a 66ch, que es lo que se
+   quiere para un texto y lo contrario de lo que se quiere para una rejilla */
+.bloque ul.rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));
+  gap:clamp(14px,2.2vw,22px);list-style:none;max-width:none}
+.muestra .bajada,.sinnada{max-width:62ch}
+.eq{display:flex;flex-direction:column;background:var(--paño);border-radius:12px;
+  border:1px solid rgba(var(--tinta),.1);overflow:hidden;
+  transition:border-color .3s var(--sale),transform .3s var(--sale)}
+.eq:hover{border-color:rgba(var(--tinta),.26);transform:translateY(-2px)}
+/* con el pulgar se toca la tarjeta entera, no se apunta a un botón */
+.eq:not(.vendido){cursor:pointer}
+.eq:focus-within{border-color:rgba(var(--seña),.55)}
+.eq .foto{aspect-ratio:4/3;background:#0A0908;position:relative;overflow:hidden}
+.eq .foto img{width:100%;height:100%;object-fit:cover}
+.eq .foto .vacia{display:flex;align-items:center;justify-content:center;height:100%;
+  color:rgba(var(--tinta),.3);font-size:12.5px;letter-spacing:.1em;text-transform:uppercase}
+.eq .cuerpo{display:flex;flex-direction:column;gap:7px;padding:15px 16px 16px;flex:1}
+.eq h3{font-family:var(--disp);font-weight:600;font-size:17px;line-height:1.2;
+  letter-spacing:-.01em}
+.eq .ficha{font-size:13px;line-height:1.5;color:rgba(var(--tinta),.66)}
+.eq .pie{display:flex;align-items:center;justify-content:space-between;gap:10px;
+  margin-top:auto;padding-top:10px}
+.eq .precio{font-family:var(--disp);font-weight:700;font-size:19px;color:var(--luz)}
+.eq .precio small{font-weight:500;font-size:12px;color:rgba(var(--tinta),.55);
+  margin-left:3px}
+/* El botón de cada tarjeta va en crema, no en amarillo: con ocho equipos en
+   pantalla, ocho pastillas amarillas dejan de ser una señal y pasan a ser el
+   fondo. El amarillo queda para el filtro que está puesto. */
+.eq .ver{display:inline-flex;align-items:center;justify-content:center;min-height:44px;
+  padding:0 16px;border-radius:99px;border:0;cursor:pointer;
+  background:var(--luz);color:var(--hondo);font:700 13.5px/1 var(--texto)}
+.eq .ver:focus-visible{outline:2px solid var(--señal);outline-offset:3px}
+.sena{position:absolute;top:10px;left:10px;padding:5px 11px;border-radius:99px;
+  font:700 11px/1 var(--disp);letter-spacing:.1em;text-transform:uppercase}
+.sena.reservado{background:#F5BE5B;color:#1A1711}
+.sena.vendido{background:rgba(var(--suelo),.84);color:rgba(var(--tinta),.8);
+  border:1px solid rgba(var(--tinta),.3)}
+.eq.vendido{opacity:.52}
+.eq.vendido .foto img{filter:grayscale(1)}
+.eq.vendido:hover{transform:none;border-color:rgba(var(--tinta),.1)}
+
+/* la ficha completa */
+dialog.ficha{width:min(720px,calc(100vw - 32px));max-height:88vh;padding:0;border:0;
+  border-radius:14px;background:var(--paño);color:var(--luz);overflow:auto}
+dialog.ficha::backdrop{background:rgba(6,6,5,.82)}
+dialog.ficha .cerrar{position:sticky;top:0;z-index:2;display:flex;
+  align-items:center;justify-content:space-between;gap:12px;padding:10px 12px 10px 18px;
+  background:rgba(var(--pano),.94);backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(var(--tinta),.12)}
+dialog.ficha .cerrar strong{font-family:var(--disp);font-size:15px}
+dialog.ficha .cerrar button{width:44px;height:44px;border:0;border-radius:50%;
+  background:none;color:rgba(var(--tinta),.7);cursor:pointer;font-size:22px;line-height:1}
+dialog.ficha .cerrar button:hover{color:var(--luz);background:rgba(var(--tinta),.1)}
+dialog.ficha .cerrar button:focus-visible{outline:2px solid var(--señal);outline-offset:2px}
+.tiras{display:grid;gap:8px;padding:16px 18px 0}
+.tiras img{width:100%;height:auto;border-radius:10px;background:#0A0908}
+.detalle{padding:16px 18px 20px}
+.detalle dl{display:grid;grid-template-columns:auto 1fr;gap:9px 18px;
+  font-size:14.5px;line-height:1.45}
+.detalle dt{color:rgba(var(--tinta),.56)}
+.detalle dd{color:var(--luz)}
+.detalle .nota{margin-top:14px;padding-left:12px;
+  border-left:2px solid rgba(var(--seña),.5);color:rgba(var(--tinta),.8);font-size:14px}
+.detalle .cierre-eq{display:flex;flex-wrap:wrap;align-items:center;gap:12px;
+  margin-top:18px;padding-top:16px;border-top:1px solid rgba(var(--tinta),.12)}
+.detalle .cierre-eq .precio{font-family:var(--disp);font-weight:700;font-size:24px}
+.detalle .wsp{display:inline-flex;align-items:center;gap:8px;min-height:48px;
+  padding:0 20px;border-radius:99px;background:var(--luz);color:var(--hondo);
+  font-weight:700;font-size:15px;margin-left:auto}
+.detalle .wsp svg{width:17px;height:17px;fill:currentColor}
+.detalle .wsp:focus-visible{outline:2px solid var(--señal);outline-offset:3px}
+
+
+/* ---------- el teléfono: un equipo por pantalla ----------
+   El enlace de este catálogo se pega en un WhatsApp y se abre con el pulgar.
+   Ahí no sirve una grilla de tarjetitas: sirve la foto grande, el nombre, el
+   precio, y un botón del ancho del dedo. Una tarjeta ocupa casi la pantalla,
+   así que se recorre como se recorre cualquier feed. */
+@media (max-width:640px){
+  .bloque ul.rejilla{grid-template-columns:1fr;gap:20px}
+  .eq{border-radius:14px}
+  .eq .foto{aspect-ratio:4/5}
+  .eq .cuerpo{gap:8px;padding:16px 17px 17px}
+  .eq h3{font-size:21px}
+  .eq .ficha{font-size:13.5px}
+  .eq .pie{flex-direction:column;align-items:stretch;gap:12px;padding-top:12px}
+  .eq .precio{font-size:25px}
+  .eq .ver{width:100%;min-height:50px;font-size:15px}
+  .sena{top:12px;left:12px;font-size:11.5px;padding:6px 13px}
+  dialog.ficha{width:100vw;max-width:100vw;max-height:100dvh;height:100dvh;
+    border-radius:0;margin:0}
+  .tiras{padding:0;gap:0;grid-auto-flow:column;grid-auto-columns:100%;
+    display:grid;overflow-x:auto;scroll-snap-type:x mandatory;
+    scrollbar-width:none}
+  .tiras::-webkit-scrollbar{display:none}
+  .tiras img{border-radius:0;scroll-snap-align:center;aspect-ratio:4/5;
+    object-fit:cover}
+  .detalle{padding:18px 18px calc(24px + env(safe-area-inset-bottom,0px))}
+  .detalle .cierre-eq{position:sticky;bottom:0;background:var(--paño);
+    padding-bottom:env(safe-area-inset-bottom,0px)}
+  .detalle .wsp{width:100%;justify-content:center;margin-left:0}
+}
+
+.aviso-muestra{margin-bottom:18px;padding:11px 14px;border-radius:9px;
+  border-left:3px solid var(--señal);background:rgba(var(--seña),.08);
+  color:rgba(var(--tinta),.88);font-size:14px;line-height:1.45}
+.sinnada{padding:clamp(28px,5vw,48px) 0;color:rgba(var(--tinta),.7);
+  font-size:16px;line-height:1.55;max-width:56ch}
+.fecha{margin-top:clamp(20px,3vw,30px);font-size:13px;color:rgba(var(--tinta),.5)}
+
+.in{max-width:1120px}</style>
+</head>
+<body>
+<nav class="vuelta" aria-label="Volver">
+  <div class="in">
+    <a class="atras" href="/"><img class="inf-atras" src="/favicon.svg" alt="" width="24" height="24" decoding="async"><span aria-hidden="true">‹</span> <b>Volver</b> al sitio<i> · VND&nbsp;Conectando&nbsp;Valores</i></a>
+    <a class="wsp" href="https://wa.me/5491125719820" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+</nav>
+
+<main>
+  <header class="cab"><div class="in">
+    <span class="rubro">Equipos · venta directa</span>
+    <h1>Equipos<br>en venta.</h1>
+    <p class="resumen">Cada equipo con su ficha técnica completa, sus fotos reales y el
+      precio a la vista. Lo que no sabemos de un equipo, no figura.</p>
+  </div></header>
+
+  <section class="bloque"><div class="in">
+    
+    <div class="barra-cat">
+      <label class="buscador">
+        <span class="sr">Buscar</span>
+        <input id="busca" type="search" placeholder="Buscar marca, modelo, procesador…"
+               autocomplete="off" enterkeyhint="search">
+      </label>
+      <label class="ordenar"><span class="sr">Ordenar por</span>
+        <select id="orden">
+          <option value="relevancia">Disponibles primero</option>
+          <option value="barato">Menor precio</option>
+          <option value="caro">Mayor precio</option>
+        </select>
+      </label>
+    </div>
+    <div class="catalogo">
+      
+      <div class="resultados">
+        <p class="cuenta cuenta-esc">0 equipos</p>
+        <div id="rejilla"><p class="sinnada">Por ahora no hay equipos publicados. Escribinos por WhatsApp y te avisamos cuando entre el próximo.</p></div>
+        
+      </div>
+    </div>
+  </div></section>
+</main>
+
+<dialog class="ficha" id="ficha" aria-label="Ficha del equipo">
+  <div class="cerrar"><strong id="fTitulo"></strong>
+    <button type="button" id="fCerrar" aria-label="Cerrar">×</button></div>
+  <div id="fCuerpo"></div>
+</dialog>
+
+<footer class="sello"><div class="in">Sitio creado por VNDSTUDIO by Cesar Notario · v1.0</div></footer>
+
+<script src="catalogo.js" defer></script>
+</body>
+</html>
